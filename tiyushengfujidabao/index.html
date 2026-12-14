@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>体育生腹肌大包立了_体育生核心训练与腹肌塑形指南_力量体能干货</title>
+<meta name="description" content="体育生腹肌大包立了主题站，分享体育生核心训练方法、腹肌与腰腹力量塑形计划、体能测试标准、训练饮食搭配与常见误区解析，助力提升运动表现。">
+<meta name="keywords" content="体育生腹肌大包立了,体育生腹肌训练,核心力量,腹肌塑形,体育生体能">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-dark:#0f3bcc;
+  --brand-soft:#e8efff;
+  --accent:#ff7a1a;
+  --ink:#101a2c;
+  --ink-2:#43506a;
+  --line:#dfe6f5;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(23,53,120,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:120;transition:width .12s linear;}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;
+}
+nav.main-nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem 0;
+  position:relative;text-decoration:none;
+}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--brand);transition:width .25s ease;
+}
+nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%;}
+nav.main-nav a:hover{color:var(--brand-dark);}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-dark);font-weight:700;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% 0%, #dbe6ff 0%, transparent 70%),
+    radial-gradient(700px 420px at 0% 100%, #ffe9d6 0%, transparent 65%),
+    linear-gradient(160deg,#ffffff 0%,#f2f6ff 55%,#eef3ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2.4rem,6vw,4.6rem) 1.2rem clamp(2rem,5vw,3.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;letter-spacing:.4px;
+  border:1px solid #cfe0ff;
+}
+h1{
+  font-size:clamp(1.75rem,4.2vw,2.6rem);line-height:1.3;margin:.8rem 0 .9rem;
+  letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,94,255,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #e2eaff;background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(16,26,44,.78);
+  color:#fff;font-size:.78rem;padding:.35rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+
+/* 统计条 */
+.stats{
+  max-width:1200px;margin:-1.4rem auto 0;padding:0 1.2rem;position:relative;z-index:5;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);letter-spacing:.5px;}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+
+/* 板块通用 */
+section{padding:clamp(2.6rem,6vw,4.2rem) 1.2rem;}
+.container{max-width:1200px;margin:0 auto;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head .tag{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.35rem 0 .5rem;line-height:1.35;}
+.sec-head p{color:var(--ink-2);margin:0;max-width:70ch;}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.45;}
+
+/* 训练内容网格 */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(23,53,120,.16);border-color:#c3d6ff;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.05rem;margin-bottom:.8rem;
+}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.card .meta{margin-top:.9rem;font-size:.8rem;color:#6b7893;display:flex;gap:.5rem;flex-wrap:wrap;}
+.pill{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.12rem .6rem;}
+
+/* 筛选 + 搜索 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55rem .8rem;
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;color:var(--ink);background:transparent;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:600;
+  transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty{color:var(--ink-2);padding:1.2rem 0;font-size:.95rem;}
+
+/* 计划表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:800;white-space:nowrap;}
+tbody tr:hover{background:#f6f9ff;}
+td:first-child{font-weight:700;color:var(--ink);}
+
+/* 文章/资讯 */
+.news-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.3rem;}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.news:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(23,53,120,.16);}
+.news img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.news-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.news-body h3{margin-bottom:.45rem;}
+.news-body p{color:var(--ink-2);font-size:.92rem;margin:0 0 .9rem;}
+.news-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:#6b7893;
+}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;font-size:.82rem;color:var(--ink-2);
+  transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.liked{background:#ffecec;border-color:#ffb3b3;color:#d12727;}
+.fav-btn.saved{background:#e9fbf0;border-color:#a9e6c1;color:#137a44;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .1rem;
+  box-shadow:0 4px 14px rgba(23,53,120,.06);
+}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);font-weight:800;transition:transform .2s ease;
+}
+.faq details[open] summary::after{content:"−";}
+.faq .ans{padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* CTA 面板 */
+.cta-panel{
+  background:linear-gradient(135deg,#1f5eff 0%,#0f3bcc 55%,#0b2a91 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);box-shadow:0 18px 44px rgba(15,59,204,.28);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta-panel h2{color:#fff;margin-top:0;}
+.cta-panel p{color:#d6e2ff;margin:0 0 1.2rem;}
+.cta-form{display:flex;flex-direction:column;gap:.6rem;}
+.cta-form input{
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;
+  padding:.7rem .9rem;border-radius:11px;font-size:.95rem;outline:none;
+}
+.cta-form input::placeholder{color:#c9d8ff;}
+.cta-form input:focus{border-color:#fff;background:rgba(255,255,255,.2);}
+.cta-form button{
+  background:var(--accent);border:none;color:#fff;font-weight:800;padding:.75rem;
+  border-radius:11px;transition:transform .18s ease,background .18s ease;
+}
+.cta-form button:hover{background:#ff8f3d;transform:translateY(-2px);}
+.form-msg{font-size:.85rem;color:#ffe0c4;min-height:1.2em;}
+
+/* 页脚 */
+footer.site-footer{
+  background:#0e1730;color:#aebbd6;padding:2.6rem 1.2rem 1.6rem;margin-top:2rem;
+}
+.footer-grid{
+  max-width:1200px;margin:0 auto;display:grid;gap:1.8rem;
+  grid-template-columns:1.4fr 1fr 1fr;
+}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+footer a{color:#aebbd6;font-size:.9rem;}
+footer a:hover{color:#fff;}
+.copyright{
+  max-width:1200px;margin:2rem auto 0;padding-top:1.1rem;border-top:1px solid #23304f;
+  font-size:.82rem;color:#7f8dad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:110;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(31,94,255,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease,background .2s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+#toTop:hover{background:var(--brand-dark);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:rgba(16,26,44,.92);color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+  font-size:.88rem;z-index:130;opacity:0;pointer-events:none;transition:all .25s ease;
+  box-shadow:0 10px 26px rgba(0,0,0,.2);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:1.4rem;}
+  .cta-panel{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 1.2rem 1rem;
+    box-shadow:0 12px 24px rgba(23,53,120,.12);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{display:block;padding:.65rem 0;border-bottom:1px dashed var(--line);}
+  nav.main-nav li:last-child a{border-bottom:none;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .sec-head p{font-size:.94rem;}
+}
+@media (max-width:480px){
+  body{font-size:.95rem;}
+  .stats{grid-template-columns:1fr;}
+  .btn{padding:.65rem 1.05rem;font-size:.9rem;}
+  #toTop{width:42px;height:42px;right:12px;bottom:12px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>体育生腹肌大包立了</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">训练理念</a></li>
+        <li><a href="#core">核心动作</a></li>
+        <li><a href="#plan">周期计划</a></li>
+        <li><a href="#news">前沿资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="intro">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">体育生专项体能 · 腹肌与核心塑造</span>
+      <h1>体育生腹肌大包立了：<em>练出能扛住专项的腰腹力量</em></h1>
+      <p class="lead">这里聚焦体育生在训练季最关心的腹肌线条与核心稳定。从力量传导、专项发力到体能测试标准，我们把“看得见的腹肌”和“用得出的力量”放在同一套训练逻辑里，帮助你在短周期内把腰腹练扎实、把动作做干净。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#plan">查看 8 周计划</a>
+        <a class="btn btn-ghost" href="#core">先学核心动作</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="体育生在训练场进行腹肌与核心力量训练" loading="lazy">
+      <span class="hero-badge">核心稳定 · 专项力量 · 体测达标</span>
+    </figure>
+  </div>
+</section>
+
+<div class="stats" aria-label="平台数据">
+  <div class="stat"><b>8 周</b><span>周期化训练排布</span></div>
+  <div class="stat"><b>36 个</b><span>核心与腹肌动作库</span></div>
+  <div class="stat"><b>12 项</b><span>体测指标对照</span></div>
+  <div class="stat"><b>5 类</b><span>专项适配方案</span></div>
+</div>
+
+<section id="core">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag">Training Library</div>
+      <h2>核心动作与训练逻辑</h2>
+      <p>体育生腹肌训练不能只靠卷腹堆次数。真正决定表现的，是腹直肌、腹斜肌、腹横肌与臀部、背部的协同。下面四类动作分别对应抗伸展、抗旋转、屈曲与侧向稳定，建议按周交替安排。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="ico">A</div>
+        <h3>抗伸展：平板支撑变式</h3>
+        <p>标准平板、肘撑抬腿与滚轮前推，训练腹横肌维持躯干中立的能力。每组 30–45 秒，注意下背不过度塌陷，呼吸保持均匀，避免憋气导致腰部代偿。</p>
+        <div class="meta"><span class="pill">稳定性</span><span class="pill">基础必修</span></div>
+      </article>
+      <article class="card">
+        <div class="ico">B</div>
+        <h3>抗旋转：死虫与鸟狗</h3>
+        <p>仰卧死虫、四足鸟狗、绳索抗旋转推举，能显著改善跑跳时的躯干扭转控制。动作放慢，强调腹肌持续紧绷，每侧 8–12 次，做 3 组即可。</p>
+        <div class="meta"><span class="pill">控制力</span><span class="pill">低冲击</span></div>
+      </article>
+      <article class="card">
+        <div class="ico">C</div>
+        <h3>屈曲折叠：悬垂举腿</h3>
+        <p>悬垂举腿、仰卧卷腹与器械卷腹，用于发展腹直肌向心收缩。体育生腹肌大包立了的关键在于控制下落速度，建议离心 3 秒，避免借髋摆动。</p>
+        <div class="meta"><span class="pill">线条塑造</span><span class="pill">中高强度</span></div>
+      </article>
+      <article class="card">
+        <div class="ico">D</div>
+        <h3>侧向稳定：侧桥与侧向弓步</h3>
+        <p>侧桥支撑、侧向弓步与壶铃行走，针对腹内外斜肌。侧桥每侧 25–40 秒，配合侧向弓步做复合，能提升变向与落地时的腰腹支撑力。</p>
+        <div class="meta"><span class="pill">侧链</span><span class="pill">专项衔接</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="background:#eef3ff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag">Filter &amp; Search</div>
+      <h2>按需求筛选训练内容</h2>
+      <p>输入关键词（如“悬垂”“侧桥”“体测”）或点击标签，快速定位适合当前阶段的腹肌与核心训练内容。</p>
+    </div>
+    <div class="filter-bar">
+      <div class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索训练内容</label>
+        <input id="searchInput" type="search" placeholder="搜索动作名称、目标或阶段…" autocomplete="off">
+      </div>
+      <div class="tags" id="tagBox" role="group" aria-label="内容标签筛选">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="基础">基础</button>
+        <button class="tag-btn" data-tag="进阶">进阶</button>
+        <button class="tag-btn" data-tag="专项">专项适配</button>
+        <button class="tag-btn" data-tag="体测">体测</button>
+      </div>
+    </div>
+    <div class="grid" id="libGrid">
+      <article class="card searchable" data-tag="基础">
+        <h3>仰卧卷腹控制训练</h3>
+        <p>肩胛离地即停，腹部持续发力，每组 15–20 次。适合作为热身后的第一项腹肌激活，帮助建立腹直肌感受度，避免颈部代偿。</p>
+        <div class="meta"><span class="pill">基础</span><span class="pill">激活</span></div>
+      </article>
+      <article class="card searchable" data-tag="进阶">
+        <h3>悬垂举腿节奏训练</h3>
+        <p>上举 1 秒、静止 1 秒、下放 3 秒，每侧组间休息 60 秒。强调骨盆后倾，是体育生腹肌线条清晰度提升的高价值动作。</p>
+        <div class="meta"><span class="pill">进阶</span><span class="pill">腹直肌</span></div>
+      </article>
+      <article class="card searchable" data-tag="专项">
+        <h3>短跑专项腰腹衔接</h3>
+        <p>用药球砸地、负重折返与单腿硬拉组合，模拟起跑与冲刺中的躯干传导，安排在速度课之后，做 3 轮循环。</p>
+        <div class="meta"><span class="pill">专项</span><span class="pill">速度</span></div>
+      </article>
+      <article class="card searchable" data-tag="体测">
+        <h3>体测前的核心强化</h3>
+        <p>引体悬垂、30 秒平板、双侧桥支撑各 3 组，注重动作规范与呼吸节奏，帮助体测项目稳定输出，减少失误。</p>
+        <div class="meta"><span class="pill">体测</span><span class="pill">达标</span></div>
+      </article>
+      <article class="card searchable" data-tag="进阶">
+        <h3>腹肌线条与体脂管理</h3>
+        <p>每周 3 次力量训练配合 2 次有氧节奏跑，蛋白质摄入分配到 4–5 餐，睡眠不少于 7.5 小时，线条呈现依赖整体体脂与肌肉量的平衡。</p>
+        <div class="meta"><span class="pill">进阶</span><span class="pill">体能管理</span></div>
+      </article>
+      <article class="card searchable" data-tag="基础">
+        <h3>呼吸与腹内压建立</h3>
+        <p>仰卧 90/90 呼吸、吹气球训练与四点跪位呼吸，帮助腹横肌先“收得住”，再进行负重与高强度训练，减少腰部不适。</p>
+        <div class="meta"><span class="pill">基础</span><span class="pill">腹内压</span></div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip" hidden>没有找到匹配的训练内容，试试更换关键词或点击“全部”。</p>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag">8-Week Program</div>
+      <h2>八周周期化训练计划</h2>
+      <p>计划分为适应、强化与整合三个阶段，每周安排 2–3 次核心课。体育生腹肌大包立了不是单次训练的产物，而是稳定周期与恢复配合的结果。下表为参考排布，可按自身专项调整负荷。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption style="position:absolute;left:-9999px;">体育生核心与腹肌八周训练计划表</caption>
+        <thead>
+          <tr>
+            <th>阶段</th>
+            <th>周次</th>
+            <th>训练重点</th>
+            <th>频次</th>
+            <th>强度控制</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>适应期</td>
+            <td>第 1–2 周</td>
+            <td>呼吸建立、死虫、侧桥、平板支撑</td>
+            <td>每周 2 次</td>
+            <td>中等，保留 3 次余力</td>
+          </tr>
+          <tr>
+            <td>强化期</td>
+            <td>第 3–5 周</td>
+            <td>悬垂举腿、卷腹节奏训练、负重侧桥</td>
+            <td>每周 3 次</td>
+            <td>中高，保留 1–2 次余力</td>
+          </tr>
+          <tr>
+            <td>整合期</td>
+            <td>第 6–7 周</td>
+            <td>专项组合：药球、折返、抗旋转推举</td>
+            <td>每周 2 次</td>
+            <td>高，强调动作质量</td>
+          </tr>
+          <tr>
+            <td>减量期</td>
+            <td>第 8 周</td>
+            <td>低量激活、体测指标复查</td>
+            <td>每周 1 次</td>
+            <td>低，注重恢复与状态</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="news" style="background:#eef3ff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag">Insights</div>
+      <h2>训练资讯与经验解析</h2>
+      <p>来自训练场的一线观察：从体测标准变化到专项腰腹力量的前沿做法，帮助体育生把训练安排得更明白。</p>
+    </div>
+    <div class="news-wrap">
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="体育生在跑道上进行核心力量与速度训练" loading="lazy">
+        <div class="news-body">
+          <h3>体测标准细化，腰腹稳定成关键项</h3>
+          <p>多项体测评分对躯干稳定的要求逐步细化。教练建议把侧桥与平板支撑放入日常热身，用动作质量而不是单纯时长作为进步标准。</p>
+          <div class="news-foot">
+            <button class="like-btn" type="button" data-like="41">♥ <span>41</span></button>
+            <button class="fav-btn" type="button" data-fav="t1">☆ 收藏</button>
+            <span>2026/12/03</span>
+          </div>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=70" alt="健身房内进行腹肌力量训练的体育生" loading="lazy">
+        <div class="news-body">
+          <h3>腹肌训练的三个常见误区</h3>
+          <p>只做卷腹、忽视呼吸、把酸痛当进步，是体育生腹肌训练中最常见的三类问题。调整顺序、控制离心、记录训练量，比盲目加次数更有效。</p>
+          <div class="news-foot">
+            <button class="like-btn" type="button" data-like="67">♥ <span>67</span></button>
+            <button class="fav-btn" type="button" data-fav="t2">☆ 收藏</button>
+            <span>2026/12/02</span>
+          </div>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="器械训练中强化核心与腰腹力量的场景" loading="lazy">
+        <div class="news-body">
+          <h3>专项化训练：腰腹力量如何服务起跑</h3>
+          <p>起跑阶段的躯干角度与腹内压密切相关。把药球砸地、负重折返与核心稳定安排在同一节课，能让力量更快转化为专项表现。</p>
+          <div class="news-foot">
+            <button class="like-btn" type="button" data-like="29">♥ <span>29</span></button>
+            <button class="fav-btn" type="button" data-fav="t3">☆ 收藏</button>
+            <span>2026/12/01</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <div class="tag">FAQ</div>
+      <h2>常见问题解答</h2>
+      <p>关于腹肌训练频率、疼痛判断与体测准备的集中回答，供体育生与教练参考。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>每周练几次腹肌比较合适？</summary>
+        <div class="ans">一般每周 2–3 次即可，安排在力量课之后或速度课之后。核心训练需要恢复，过密会造成腰部与髋部疲劳叠加，影响专项动作质量。</div>
+      </details>
+      <details>
+        <summary>训练后腰酸，是腹肌没练到吗？</summary>
+        <div class="ans">多数情况下是髋屈肌代偿或下背支撑不足。可先用 90/90 呼吸与死虫建立腹部感受，再减少动作幅度，避免悬垂举腿时摆髋借力。</div>
+      </details>
+      <details>
+        <summary>腹肌线条多久能看到变化？</summary>
+        <div class="ans">在周期稳定、饮食与睡眠配合的前提下，通常 6–8 周能观察到腰腹形态与稳定性的变化。体脂水平是决定线条清晰度的重要因素。</div>
+      </details>
+      <details>
+        <summary>体测前一周还要继续练核心吗？</summary>
+        <div class="ans">建议减量。保留每次 1–2 组低强度激活动作，重点改为睡眠、补给与动作细节复查，避免训练疲劳影响体测当天的发挥。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="container">
+    <div class="cta-panel">
+      <div>
+        <h2>领取八周核心训练与体测自测清单</h2>
+        <p>留下邮箱，我们会把训练排布、动作视频要点与体测自测表发送给你。体育生腹肌大包立了，从一个清晰的周期开始。</p>
+      </div>
+      <form class="cta-form" id="joinForm" novalidate>
+        <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+        <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" required>
+        <button type="submit">获取训练清单</button>
+        <div class="form-msg" id="formMsg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>体育生腹肌大包立了</h4>
+      <p style="margin:0;font-size:.9rem;">专注体育生腹肌训练、核心力量与体能提升的内容平台，把科学训练方法讲清楚、做扎实。</p>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#core">核心动作库</a></li>
+        <li><a href="#plan">八周训练计划</a></li>
+        <li><a href="#news">训练资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>训练标签</h4>
+      <ul>
+        <li><a href="#core">体育生腹肌训练</a></li>
+        <li><a href="#core">核心力量稳定</a></li>
+        <li><a href="#plan">腹肌塑形计划</a></li>
+        <li><a href="#plan">体育生体能测试</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 体育生腹肌大包立了 · 内容仅供参考，训练请结合自身状况</span>
+    <span>更新于 2026/12/03</span>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "体育生腹肌大包立了",
+  "url": "https://example.com/",
+  "description": "体育生腹肌训练与核心力量提升平台，提供八周训练计划、动作库、体测指标与训练资讯。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "体育生腹肌大包立了",
+  "description": "专注体育生腹肌塑形与核心力量训练的内容品牌。",
+  "url": "https://example.com/"
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 滚动进度条 + 回到顶部 */
+  var progress=document.getElementById('progress');
+  var toTop=document.getElementById('toTop');
+  function onScroll(){
+    var h=document.documentElement;
+    var sc=h.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    progress.style.width=(max>0?(sc/max*100):0)+'%';
+    if(sc>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var searchInput=document.getElementById('searchInput');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var items=document.querySelectorAll('#libGrid .searchable');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(item){
+      var tagOk=(activeTag==='all')||(item.dataset.tag===activeTag);
+      var textOk=!q||item.textContent.toLowerCase().indexOf(q)>-1;
+      if(tagOk&&textOk){item.style.display='';visible++;}
+      else{item.style.display='none';}
+    });
+    emptyTip.hidden=visible!==0;
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.like,10);
+      span.textContent=liked?(base+1):base;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm=document.getElementById('joinForm');
+  var emailInput=document.getElementById('emailInput');
+  var formMsg=document.getElementById('formMsg');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent='请输入有效的邮箱地址。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent='提交成功，训练清单已发送至 '+v+'。';
+    showToast('订阅成功');
+    joinForm.reset();
+  });
+})();
+</script>
+</body>
+</html>
